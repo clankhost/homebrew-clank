@@ -1,26 +1,26 @@
 class Clank < Formula
   desc "CLI for Clank self-hosted PaaS"
   homepage "https://clank.host"
-  version "0.3.33"
+  version "0.3.35"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.33/clank_darwin_arm64.tar.gz"
-      sha256 "531fa46c294d438a2ea874cfb791b6a3604f73865be0a7a91243b59b1b905b0d"
+      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.35/clank_darwin_arm64.tar.gz"
+      sha256 "23c05471f5df5b940d297ff4f84bf9f6d51dc3612c53cd8cb5145bb05de789bd"
     else
-      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.33/clank_darwin_amd64.tar.gz"
-      sha256 "cf419d2238bb21b34d8d2b12948fc40e31591685b999ae053c751e4aa6539c57"
+      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.35/clank_darwin_amd64.tar.gz"
+      sha256 "74415407c3d71374b9e63cf2de86bd86b3f00ff8ec36f900411702e776fbf6bf"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.33/clank_linux_arm64.tar.gz"
-      sha256 "d651d78119cb728550d984c7b09b7c3525ce09893e0af81bbf639942bbffc7d9"
+      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.35/clank_linux_arm64.tar.gz"
+      sha256 "4cffd3bef55bce05ec0cadf8bab46de9b0f5ad6cf98503af9503c24c6d204080"
     else
-      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.33/clank_linux_amd64.tar.gz"
-      sha256 "643ac934255ef5dff7b0c98d7d682fc24c9b3eb3afdf07034be42f8cda725f91"
+      url "https://github.com/clankhost/clank-cli/releases/download/v0.3.35/clank_linux_amd64.tar.gz"
+      sha256 "9a27fcf27dd28270885dff63dd6be6385ad3e1f0516cbea4818672be088659d3"
     end
   end
 
